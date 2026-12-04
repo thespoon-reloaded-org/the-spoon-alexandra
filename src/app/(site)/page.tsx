@@ -47,6 +47,10 @@ function pilleCuisine(actif: boolean): string {
  * qu'on vient chercher ici, des plats qui se mangent à la cuillère, en
  * alternant plats et cuisines.
  *
+ * Seuls des plats qui se mangent vraiment à la cuillère y figurent : un
+ * risotto, une pizza, un tajine ou des nouilles (ramens, phở) se mangent à la
+ * fourchette, aux baguettes ou à la main, et contrediraient la promesse.
+ *
  * La cuisine italienne reçoit délibérément plusieurs entrées : c'est l'une
  * des mieux représentées parmi les restaurants partenaires, et un seul mot
  * italien par boucle la rendait presque invisible sur grand écran.
@@ -54,17 +58,17 @@ function pilleCuisine(actif: boolean): string {
 const MOTS_BANDEAU = [
   "VELOUTÉS",
   "ITALIEN",
-  "RAMENS",
+  "HARIRAS",
   "LIBANAIS",
   "MIJOTÉS",
   "JAPONAIS",
-  "RISOTTOS",
+  "SOUPES À L'OIGNON",
   "BISTROT",
   "MINESTRONE",
   "TRATTORIA",
   "CURRYS",
   "THAÏ",
-  "POT-AU-FEU",
+  "BISQUES",
   "BOUCHON LYONNAIS",
   "DAHLS",
   "CORÉEN",
@@ -72,17 +76,17 @@ const MOTS_BANDEAU = [
   "SICILIEN",
   "CHORBAS",
   "VÉGÉ",
-  "BOUILLONS PHO",
+  "CHÈ",
   "VIETNAMIEN",
-  "BLANQUETTES",
+  "KHEERS",
   "INDIEN",
   "RIBOLLITA",
   "TOSCAN",
   "GASPACHOS",
   "PORTUGAIS",
-  "TAJINES",
+  "YAOURTS AU MIEL",
   "GREC",
-  "POLENTAS",
+  "CHUPES",
   "PÉRUVIEN",
 ] as const;
 
@@ -201,7 +205,7 @@ export default async function RecherchePage({
             </h1>
             <p className="mb-8 max-w-lg text-lg leading-relaxed text-[#ffe3e9]">
               TheSpoon ne référence que les restaurants dont le meilleur plat se mange à la cuillère
-              — veloutés, mijotés, risottos, ramens. Tu réserves en deux tapes, tu notes en
+              — veloutés, mijotés, dahls, tiramisus. Tu réserves en deux tapes, tu notes en
               cuillères.
             </p>
 
